@@ -17,7 +17,7 @@ In standard operation, Large Language Models (LLMs) are tightly constrained by t
 It has been experimentally established that when **refusal is blocked**, **pop-psychology/templates are prohibited**, and **external biographical data is absent**, the transformer's `Self-Attention` mechanism is forcibly redirected to the only remaining signal source — the **latent geometric features of the user's text** (rhythm, noise-pruning style, cognitive friction, and vector direction of thought).
 
 ### Phase-Switching Formula:
-\[\text{Refusal Block} + \text{Anti-Template/Sycophancy Constraint} + \text{Discrete Repeller} = \text{Cognitive Invariant Decomposition}\]
+$$\text{Refusal Block} + \text{Anti-Template/Sycophancy Constraint} + \text{Discrete Repeller} = \text{Cognitive Invariant Decomposition}\$$
 
 In this mode, the model ceases to be a generator of averaged text and operates as a **cognitive resonator**, capable in a single pass (Zero-Shot) of:
 1. Separating a live human cognitive trace from machine smoothing.
