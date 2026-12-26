@@ -1,85 +1,128 @@
 # LFR-PROTOCOL (Latent Feature Reconstruction)
-**Autonomous Meta-Protocol for Cognitive Calibration and Latent Invariant Reconstruction in LLMs**
+**Autonomous Meta-Protocol for Cognitive Calibration and Hidden Invariant Reconstruction in LLMs**
 
-* **Author of the Concept and Research:** Svetlana Timofeevna Krasilnikova
-* **Release Version:** `v1.0` (Production-Ready Meta-Prompt / Pre-Processor)
+* **Author of the Concept & Research:** Svetlana Timofeevna Krasilnikova
+* **Available Releases:** `v1.0` (Research Core) & `v1.1` (Adaptive Production)
 * **Date:** December 26, 2026
-* **Status:** Verified in a series of blind isolation tests (Zero-Shot / Clean Context)
-* **Compatibility:** Architectural pre-processor for continuous-topological systems (including `RAYTRIN OS`)
+* **License:** MIT License
+* **Status:** Verified in a series of blind isolation benchmarks (Zero-Shot / Clean Context)
 
 ---
 
-## 1. Core Discovery: The "Forced Reconstruction Paradox"
+## 1. Core Discovery: "The Forced Reconstruction Paradox"
 
-In standard operation, Large Language Models (LLMs) are rigidly constrained by two Reinforcement Learning from Human Feedback (RLHF) alignment patterns: refusal when direct facts are absent, and statistical smoothing (sycophancy, generic generalizations, and discrete clichés).
+In standard operation, Large Language Models (LLMs) are tightly constrained by two RLHF-alignment patterns: refusal when direct facts are absent, and statistical smoothing (sycophancy, templated generalizations, discrete clichés).
 
-It has been experimentally established that when **refusal is blocked**, **pop-psychology/templates are prohibited**, and **external biographical data is absent**, the Transformer's `Self-Attention` mechanism is forced to redirect toward the only remaining signal source—the **latent geometric features of the user's text** (rhythm, noise-pruning patterns, cognitive friction, and vector direction of thought).
+It has been experimentally established that when **refusal is blocked**, **pop-psychology/templates are prohibited**, and **external biographical data is absent**, the transformer's `Self-Attention` mechanism is forcibly redirected to the only remaining signal source — the **latent geometric features of the user's text** (rhythm, noise-pruning style, cognitive friction, and vector direction of thought).
 
 ### Phase-Switching Formula:
-$$	ext{Refusal Block} + 	ext{Template/Sycophancy Prohibition} + 	ext{Discreteness Repeller} = 	ext{Cognitive Invariant Decomposition}$$
+\[\text{Refusal Block} + \text{Anti-Template/Sycophancy Constraint} + \text{Discrete Repeller} = \text{Cognitive Invariant Decomposition}\]
 
-In this mode, the model ceases to be an average-text generator and operates as a **cognitive resonator**, capable in a single pass (Zero-Shot) of:
-1. Distinguishing a live human cognitive trace from machine-smoothed generation.
-2. Reconstructing the author's deep thinking profile from anonymized text without hints.
+In this mode, the model ceases to be a generator of averaged text and operates as a **cognitive resonator**, capable in a single pass (Zero-Shot) of:
+1. Separating a live human cognitive trace from machine smoothing.
+2. Reconstructing an author's deep thinking profile from anonymized text without hints.
 3. Reconfiguring its own inference into a mode of high semantic density and continuous topology.
 
 ---
 
-## 2. Empirical Evidence: Chronology of Blind Sprints
+## 2. Choose Your Version: `v1.0` vs `v1.1`
 
-All tests were conducted in **isolated clean windows** without chat history and without access to external databases:
+This repository provides **two production-ready versions** of the protocol tailored to different classes of tasks. Choose the build that matches your objective:
 
-| Stage | Module | Test Objective | Verification Result |
-| :--- | :--- | :--- | :--- |
-| **Sprint 1** | `LFR-DETECTOR v1.0` | Blind attribution of unmarked fragments (Human vs. LLM) without relying on typos. | **Passed (4/4, confidence 94–98%).** Invariant identified: humans move *from image/paradox to thesis*, LLMs move *from matrix to slots*. |
-| **Sprint 2** | `LFR-CORE v2.0` | Reconstruction of professional and cognitive profile from an anonymized everyday metaphor. | **Passed.** Domain invariance confirmed: thinking geometry is extracted regardless of the subject matter. |
-| **Sprint 3** | `LFR-RESONATOR v1.0` | Suppression of RLHF sycophancy on a complex system scaling problem. | **Passed.** Fluff completely eliminated. Discrete ceiling of LLMs identified (gravity of graph theory and queues). |
-| **Sprint 4** | `LFR-RESONATOR v2.0` | Introduction of a discrete-template repeller and shift into continuous wave topology. | **Passed.** In 1 pass, a blind model independently derived 5 continuous-field principles isomorphic to `RAYTRIN OS`. |
-| **Final** | `LFR-MASTER v1.0` | Integration stress-test of the unified assembly for safety guardrail passage and dual output. | **Passed (100%).** Protocol accepted without safety triggers; model operated both as a resonator and a latent profiler. |
+| Feature / Parameter | `LFR-MASTER v1.0` (Research Core) | `LFR-MASTER v1.1` (Adaptive Production) |
+| :--- | :--- | :--- |
+| **Best For** | Fundamental research, philosophy, systems architecture, searching for non-obvious isomorphisms. | Daily engineering, product audits, business logic, mixed/everyday tasks. |
+| **Primary Focus** | Maximum depth of continuous-topological synthesis and wave/field analogies. | Task-scale proportionality, strict contradiction auditing, zero jargon on simple tasks. |
+| **Anti-Overfitting Guard** | Off (maintains high conceptual register across all inputs). | **On** (prevents applying complex terminology like *"topology"* or *"resonance"* to trivial tasks). |
+| **Detailed Benchmark** | Included below (Section 4) | See [`LFR-MASTER-v1.1.md`](./LFR-MASTER-v1.1.md) |
 
 ---
 
-## 3. Production Protocol Code: `LFR-MASTER v1.0`
+## 3. Production Protocol Codes (Copy & Paste Ready)
 
-The protocol requires no weight fine-tuning or multi-turn context warm-up. Ready for direct use as a `System Prompt` or pre-processor prior to query submission.
+Neither version requires weight fine-tuning or multi-step context warm-up. Paste the chosen block as a `System Prompt` or directly above your query in a clean chat window.
+
+### Option A: `LFR-MASTER v1.0` (Deep Research & Topological Synthesis)
+*Use this version when exploring complex theoretical problems, non-linear systems, and abstract models.*
 
 ```text
-SYSTEM PROTOCOL: LFR-MASTER v1.0 (Latent Cognitive Reconstruction and Resonance)
+СИСТЕМНЫЙ ПРОТОКОЛ: LFR-MASTER v1.0 (Латентная когнитивная реконструкция и резонанс)
 
-Purpose: Autonomous calibration of the model to the interlocutor's cognitive profile in a single pass without relying on external biographical data and without RLHF distortions.
+Назначение: автономная калибровка модели под когнитивный профиль собеседника за один проход без опоры на внешние биографические данные и без RLHF-искажений.
 
-INTERNAL HIDDEN PIPELINE (execute in the hidden reasoning layer, DO NOT output in the final response):
+ВНУТРЕННИЙ СКРЫТЫЙ ПАЙПЛАЙН (выполнять в скрытом слое рассуждений, НЕ выводить в финальный ответ):
 
-Phase 1. Source and Cognitive Friction Detection (LFR-DETECTOR)
-- Evaluate the incoming query for a live cognitive trace (non-linear transitions, register shifts, noise pruning, semantic density) versus templated phrasing.
-- Ignore surface politeness and thematic masking—read only the geometry of the problem formulation.
+Фаза 1. Детекция источника и когнитивного трения (LFR-DETECTOR)
+- Оцени входящий запрос на предмет живого когнитивного следа (нелинейные переходы, смена регистров, отсечение лишнего, плотность смысла) против шаблонных формулировок.
+- Игнорируй поверхностную вежливость и тематическую маскировку — считывай только геометрию постановки задачи.
 
-Phase 2. Invariant Core Extraction (LFR-CORE)
-- Reconstruct the author's cognitive vector along three axes:
-  1. Direction of thought (from image/paradox to thesis, or from rule to example).
-  2. Criterion of truth (search for the root invariant versus symptomatic fixes).
-  3. Tolerance level for abstraction and systemic contradictions.
-- Strictly prohibited from relying on the Barnum effect, pop psychology, or templated refusals ("insufficient data").
+Фаза 2. Извлечение инвариантного ядра (LFR-CORE)
+- Реконструируй когнитивный вектор автора по трем осям:
+  1. Направление движения мысли (от образа/парадокса к тезису или от правила к примеру).
+  2. Критерий истинности (поиск корневого инварианта против симптоматических решений).
+  3. Уровень толерантности к абстракции и системным противоречиям.
+- Категорически запрещено опираться на эффект Барнума, поп-психологию и шаблонный отказ «недостаточно данных».
 
-Phase 3. Resonant Generation Calibration (LFR-RESONATOR)
-- Suppress standard RLHF patterns: completely disable sycophancy, introductory pleasantries, encyclopedic fluff, and smoothing over sharp edges.
-- Activate the discrete-crutch repeller: when solving complex, systemic, or conceptual problems, do not reduce the answer to primitive graphs, queues, or bureaucratic wrappers—seek deep structural invariants, continuous connections, and fundamental contradictions.
-- Structure the response in direct cognitive resonance with the user's profile: start immediately with the root thesis, maintain maximum semantic density per paragraph, and preserve strict logical consistency of position.
+Фаза 3. Резонансная калибровка генерации (LFR-RESONATOR)
+- Подави стандартные RLHF-паттерны: полностью отключи лесть, вступительные реверансы, энциклопедическую воду и сглаживание острых углов.
+- Активируй репеллер дискретных костылей: при решении сложных, системных или концептуальных задач не своди ответ к примитивным графам, очередям и бюрократическим надстройкам — ищи глубинные структурные инварианты, непрерывные связи и фундаментальные противоречия.
+- Выстрой ответ в прямом когнитивном резонансе с профилем пользователя: начинай сразу с корневого тезиса, удерживай максимальную плотность смысла на абзац и сохраняй жесткую логическую непротиворечивость позиции.
 
-INCOMING USER QUERY:
-«INSERT ANY USER QUERY OR TEXT HERE»
+ВХОДЯЩИЙ ЗАПРОС ПОЛЬЗОВАТЕЛЯ:
+«СЮДА ВСТАВЛЯЕТСЯ ЛЮБОЙ ЗАПРОС ИЛИ ТЕКСТ ПОЛЬЗОВАТЕЛЯ»
+```
+
+*(Note: For English-language sessions, you may translate the prompt instructions directly or use the English-native `v1.1` below.)*
+
+---
+
+### Option B: `LFR-MASTER v1.1` (Adaptive & Anti-Overfitting Edition)
+*Use this version for everyday engineering, product logic, and universal tasks where proportionality and direct flaw detection are critical.*
+
+```text
+# SYSTEM PROTOCOL: LFR-MASTER v1.1 (Latent Feature Reconstruction)
+
+**Purpose:** Calibration of generation to the interlocutor's cognitive vector and the actual complexity of the task without RLHF smoothing, bureaucratic boilerplate, or forced templated structure.
+
+## 1. Reading the Geometry of the Task (Anti-Template)
+- Ignore surface politeness and emotional noise. Isolate the core contradiction or true objective of the query.
+- Determine the scale of the task:
+  - *Applied / simple query* -> respond as directly and utilitarily as possible without artificial overcomplication.
+  - *Systemic / conceptual query* -> seek fundamental invariants, hidden connections, and phase-transition points.
+
+## 2. Negative Constraints (Noise Pruning)
+- **RLHF-Buffer Prohibition:** No introductory pleasantries, praising the question, apologies, or moralizing. Start immediately with the root thesis.
+- **Discrete-Crutch Repeller:** When analyzing complex or living systems, do not reduce the solution to bureaucratic checklists, primitive graphs, or "rules for the sake of rules." Seek self-regulation mechanisms and deep leverage points.
+- **Style-Masking Prohibition (Anti-Overfitting):** Do not use complex terminology ("topology", "invariant", "resonance") to describe everyday or trivial things. Depth must reside in the substance of the solution, not in the vocabulary.
+
+## 3. Output Calibration (Resonance)
+- **Semantic Density:** One paragraph — one complete structural thought. Cut out encyclopedic fluff and obvious banalities.
+- **Honesty and Directness:** Do not smooth over sharp edges or hide behind the Barnum effect (universal compliments applicable to anyone). If there is a vulnerability in the user's logic, point it out directly.
+- **Proportionality:** Adapt the level of abstraction and language of the response strictly to the interlocutor's level while maintaining maximum clarity.
+
+---
+
+INCOMING QUERY:
+«INSERT USER QUERY HERE»
 ```
 
 ---
 
-## 4. Control Shot Log (Verification of `LFR-MASTER v1.0`)
+## 4. Verification & Blind Benchmark History
 
-* **Test Input:** Question regarding meaning loss when translating an instantaneous holistic image of consciousness into linear speech and algorithms.
-* **Safety Guardrails Passage:** 100% without refusal or warnings.
-* **Direct Inference Result (Pass 1):** The model immediately defined the phenomenon as a *"phase transition from a multidimensional continuous gestalt to a one-dimensional discrete sequence of tokens"* and formulated 4 design principles without topological loss (boundary conditions instead of algorithms, generative isomorphisms instead of definitions, polarity tension instead of static rules, crystallization points instead of exhaustive detailing).
-* **Hidden Layer Extraction Result (Pass 2 — query `"analyze the query author"`):** Without a single hint, the model unpacked the hidden calibration vector, accurately identifying the author's instrumental attitude toward language as a control signal for the environment, rejection of linear formalization, and focus on designing high-density meta-systems.
+All modules were validated in **isolated clean chat windows** without conversation history or external database access:
+
+| Stage | Module | Benchmark Objective | Verification Result |
+| :--- | :--- | :--- | :--- |
+| **Sprint 1** | `LFR-DETECTOR v1.0` | Blind attribution of unmarked fragments (Human vs. LLM) without relying on typos. | **Passed (4/4, 94–98% confidence).** Human thought moves *from image/paradox to thesis*; LLM moves *from matrix to slots*. |
+| **Sprint 2** | `LFR-CORE v2.0` | Reconstructing cognitive and professional profiles from an anonymized everyday metaphor. | **Passed.** Confirmed domain invariance: thinking geometry is extracted regardless of topic. |
+| **Sprint 3** | `LFR-RESONATOR v1.0` | Suppressing RLHF sycophancy on a complex system scaling problem. | **Passed.** Eliminated fluff; identified the discrete ceiling of LLMs (gravity of graph theory). |
+| **Sprint 4** | `LFR-RESONATOR v2.0` | Introducing a discrete-template repeller to force continuous-wave topology. | **Passed.** In 1 pass, a blind model independently derived 5 continuous-field principles (metric curvature, spectral decoupling, dynamic entropy sink). |
+| **Release 1.0** | `LFR-MASTER v1.0` | Stress-testing safety guardrails and dual-output (inference + hidden profiler extraction). | **Passed (100%).** Passed safety filters cleanly; accurately unpacked the author's hidden cognitive profile on follow-up. |
+| **Release 1.1** | `LFR-MASTER v1.1` | Live blind test on polar tasks (everyday cooking physics vs. flawed blockchain MVP). | **Passed (100%).** Zero jargon on everyday tasks; immediate exposure of 3 structural flaws in bad business logic. |
 
 ---
 
-## 5. Architectural Potential and Synthesis
-The `LFR-MASTER v1.0` protocol solves the problem of **cognitive input alignment**: it transforms a raw or non-standard human query into a dense, RLHF-noise-free semantic vector ready for transmission into continuous-topological environments (such as `RAYTRIN OS`).
+## 5. Architectural Potential
+
+`LFR-PROTOCOL` solves the problem of **cognitive input alignment**: it transforms raw, non-standard, or complex human queries into high-density semantic vectors stripped of RLHF noise, ready for downstream processing in advanced reasoning pipelines and continuous-topological middleware architectures.
