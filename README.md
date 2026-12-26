@@ -35,7 +35,7 @@ This repository provides **two production-ready versions** of the protocol tailo
 | **Best For** | Fundamental research, philosophy, systems architecture, searching for non-obvious isomorphisms. | Daily engineering, product audits, business logic, mixed/everyday tasks. |
 | **Primary Focus** | Maximum depth of continuous-topological synthesis and wave/field analogies. | Task-scale proportionality, strict contradiction auditing, zero jargon on simple tasks. |
 | **Anti-Overfitting Guard** | Off (maintains high conceptual register across all inputs). | **On** (prevents applying complex terminology like *"topology"* or *"resonance"* to trivial tasks). |
-| **Detailed Benchmark** | Included below (Section 4) | See [`LFR-MASTER-v1.1.md`](./LFR-MASTER-v1.1.md) |
+| **Detailed Benchmark** | Included below (Section 4) | See [`LFR-MASTER-v1.1-EN.md`](./LFR-MASTER-v1.1-EN.md) |
 
 ---
 
